@@ -1,0 +1,55 @@
+FreeLLMAPI Connect — instalador universal / универсальный установщик
+======================================================================
+
+ES
+--
+Doble clic en  Arrancar-FreeLLMAPI.cmd
+
+Que hace:
+  1. Detecta el idioma del sistema (espanol / русский / English).
+  2. Comprueba e instala SIN PREGUNTAR lo que falte:
+     Node.js, pnpm, Git, OpenCode, DeepSeek Harness y la app FreeLLMAPI.
+  3. Arranca el servidor local de FreeLLMAPI (puerto 31415).
+  4. Conecta el proveedor "freellmapi" en OpenCode y en DeepSeek Harness.
+  5. Hace una prueba real y te dice si ha funcionado.
+
+Despues:
+  - En OpenCode elige el proveedor:  FreeLLMAPI (gratis)  -> modelo  auto
+  - En DeepSeek Harness elige:       FreeLLMAPI (gratis)  -> FreeLLMAPI Auto
+  - Panel del router:                http://127.0.0.1:31415
+
+No contiene datos personales de nadie: todo se detecta en tu equipo.
+Requiere Windows 10/11 con conexion a internet. Puede repetirse sin romper nada.
+
+RU
+--
+Запустите  Arrancar-FreeLLMAPI.cmd  двойным щелчком.
+
+Что делает:
+  1. Определяет язык системы (espanol / русский / English).
+  2. Проверяет и БЕЗ ВОПРОСОВ устанавливает недостающее:
+     Node.js, pnpm, Git, OpenCode, DeepSeek Harness и приложение FreeLLMAPI.
+  3. Запускает локальный сервер FreeLLMAPI (порт 31415).
+  4. Подключает провайдер "freellmapi" в OpenCode и DeepSeek Harness.
+  5. Делает реальную проверку и сообщает результат.
+
+Потом:
+  - В OpenCode выберите:       FreeLLMAPI (gratis) -> модель auto
+  - В DeepSeek Harness:        FreeLLMAPI (gratis) -> FreeLLMAPI Auto
+  - Панель роутера:            http://127.0.0.1:31415
+
+Не содержит личных данных: всё определяется на вашем компьютере.
+Нужна Windows 10/11 и интернет. Можно запускать повторно.
+
+EN
+--
+Double-click  Arrancar-FreeLLMAPI.cmd
+
+It detects the system language, checks and installs (no questions) Node.js,
+pnpm, Git, OpenCode, DeepSeek Harness and FreeLLMAPI, starts the local server,
+wires the "freellmapi" provider into OpenCode and DeepSeek Harness, and runs a
+real test.
+
+  OpenCode:            provider FreeLLMAPI (gratis) -> model auto
+  DeepSeek Harness:    provider FreeLLMAPI (gratis) -> FreeLLMAPI Auto
+  Router panel:        http://127.0.0.1:31415

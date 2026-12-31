@@ -1,0 +1,13 @@
+# never commit local state or backups
+*.bak
+*.bak-*
+*.log
+.env
+.env.*
+node_modules/
+dist/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
